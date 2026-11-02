@@ -1,0 +1,51 @@
+# Kiểm thử bản nhiều trang
+
+Project: `C:\dongnnp\study-work\code\carolina-lading-page`.
+
+Bản cập nhật chuyển website thành 7 trang độc lập: `/home`, `/about`, `/service`, `/gallery`, `/testimonials`, `/booking`, `/contact`. `/` hiển thị Home; `/services` là đường dẫn phụ. Header và Footer dùng liên kết URL thật, có trạng thái trang hiện tại. Mọi CTA Book Now vẫn mở hệ thống lldtek bên ngoài.
+
+## Kết quả kiểm tra
+
+- PASS: `npm run build` (TypeScript + Vite). Bản production tạo HTML riêng cho cả 7 trang và alias, có title/description riêng. Dev và preview xử lý URL không có dấu `/` cuối.
+- PASS: mở trực tiếp và reload 8 URL trong trình duyệt; nội dung đúng từng trang, chỉ một H1 mỗi trang, không ghép tất cả các phần thành một landing page dài.
+- PASS: HTTP 200 cho các URL, title đúng từng trang; không rơi về metadata Home khi mở `/about`, `/service`, v.v.
+- PASS: 375/390/768/1440 px, không cuộn ngang. Kiểm tra 7 trang trên mỗi kích thước; số đo trong các file `multipage-*.json` (file tablet riêng xác nhận đủ 7 trang thực sự ở 768 px).
+- PASS: menu mobile mở và chọn liên kết giữa cả 7 trang, tự đóng sau chuyển trang; thanh Booking/Call giữ đúng URL.
+- PASS: trang `/service` mở đủ 7 accordion, 67 dòng dịch vụ với giá `$`, giữ đầy đủ Pedicure Add Ons.
+- PASS: trang `/gallery` mở lightbox, focus vào nút đóng, Escape đóng được. Ảnh local vẫn phục vụ từ project.
+- PASS: `npm run check:content` đối chiếu đủ 67 dịch vụ, 6 review + phiên bản Gallery của Michelle, toàn bộ đoạn About và link nguồn. Nội dung không thay đổi khi tách trang.
+- PASS: kiểm tra console trên bản production sau điều hướng và thao tác; không có warning/error ứng dụng.
+
+Ảnh mới nằm trong `docs/screenshots/multipage/`. Ảnh và báo cáo landing page cũ được giữ làm lịch sử; `QA-LANDING-PAGE.md` ghi lại kiểm thử trước khi tách trang.
+
+## Triển khai và giới hạn giữ nguyên
+
+- Với static hosting, phục vụ `dist/<page>/index.html` cho đường dẫn trang; có thể dùng chuyển hướng directory mặc định `/service` → `/service/`. Không rewrite mọi trang về HTML Home nếu muốn giữ SEO riêng. Không cần backend.
+- Giá nguồn chỉ có `$`; không tự điền số tiền.
+- Giờ Chủ nhật chính dùng Contact: **11 AM–6 PM**; chuỗi Home **11 PM–6 PM** lưu nguyên trong snapshot, content.json và bảng đối chiếu.
+- Maps dùng địa chỉ/tọa độ gốc; liên kết Google tìm tên + địa chỉ đầy đủ vì chưa xác minh Place ID doanh nghiệp.
+- Chưa thực hiện đặt lịch/gọi thật, chưa kiểm tra thiết bị vật lý hoặc đăng hosting công khai. Các giới hạn xác minh mạng xã hội và nguồn review trong báo cáo trước vẫn áp dụng.
+- Bản trước khi sửa được bảo toàn trong `work/before-multipage/` trên máy local.
+
+## Cập nhật nút Booking Now trên mobile
+
+- Booking Now là nút tròn đỏ 82×82 px, cố định góc dưới bên phải; cách mép 16 px cộng safe-area. Có nhãn truy cập và liên kết đặt lịch đúng URL gốc, mở tab mới với rel an toàn.
+- Nút Call tròn 58×58 px nằm bên trái, thay cho thanh hành động toàn chiều ngang trước đây. Áp dụng chung mọi trang ở viewport ≤600 px.
+- Kiểm tra 375/390 px: nút hình tròn, fixed, không gây cuộn ngang; footer có khoảng đệm. Mở gallery: nút nổi ẩn, Close không bị che; đóng gallery: nút xuất hiện lại.
+- `npm run build` PASS. Ảnh: `screenshots/multipage/booking-circle-mobile.jpg`.
+
+## Cập nhật bỏ giới hạn viewport cho Booking Now
+
+- Đã đưa toàn bộ CSS nút nổi ra ngoài media query: Booking Now hiện ở mọi chiều rộng, không còn điều kiện chỉ hiện ở ≤600 px. Giữ vị trí fixed góc dưới bên phải và safe-area.
+- Xóa icon lịch trong nút tròn, chỉ còn chữ Booking Now. Link đặt lịch giữ nguyên.
+- Kiểm tra trình duyệt ở 375, 600, 601, 640, 768, 1024 và 1440 px: nút hiện, không có icon; không gây cuộn ngang. Đã kiểm tra vùng 600/601 px trước đây gây mất nút.
+- Gallery lightbox vẫn ẩn các nút nổi và khôi phục khi đóng. Console không có warning/error; build production PASS.
+- Ảnh mới: `screenshots/multipage/booking-text-only-640.jpg`.
+
+## Cập nhật 03/11/2026 — Header và cân bằng ảnh hero
+
+- Bỏ CTA Book Now khỏi Header; giữ logo và điều hướng, menu mobile vẫn đóng/mở được. CTA hero và Booking Now nổi giữ đúng URL đặt lịch.
+- Ảnh hero phủ toàn chiều ngang, căn giữa `50% 50%`; bỏ các offset trái 34%/28%/20% gây ảnh dồn sang phải. Lớp tối chuyển sắc liên tục, không còn đường ngắt dọc giữa nền đen và ảnh.
+- Cập nhật responsive image `sizes=100vw`; ảnh desktop WebP 2400×1600 (~213 KB) từ đúng ảnh local đã dùng, bản mobile 800 px giữ nguyên. Không sửa file gốc.
+- Build PASS; kiểm tra desktop 2542/1440 px và mobile 390 px: ảnh căn đều hai mép, không cuộn ngang; Header không có link CTA lldtek; menu mobile hoạt động và Escape đóng được; console không có error/warning.
+- Ảnh mới: `screenshots/multipage/hero-centered-wide.jpg`, `hero-centered-desktop.jpg`, `hero-centered-mobile.jpg`.

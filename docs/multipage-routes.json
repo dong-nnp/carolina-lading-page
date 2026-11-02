@@ -1,0 +1,107 @@
+[
+  {
+    "activeNav": "Home",
+    "brokenImages": [],
+    "h1": [
+      "CAROLINANAILS."
+    ],
+    "overflow": false,
+    "path": "/home",
+    "sections": [
+      "home",
+      ""
+    ],
+    "title": "CAROLINA NAILS | Nail Salon in Summerville, SC"
+  },
+  {
+    "activeNav": "About",
+    "brokenImages": [],
+    "h1": [
+      "The Best Service.The Best Styles."
+    ],
+    "overflow": false,
+    "path": "/about",
+    "sections": [
+      "about"
+    ],
+    "title": "About Us | CAROLINA NAILS | Summerville, SC"
+  },
+  {
+    "activeNav": "Services",
+    "brokenImages": [],
+    "h1": [
+      "You're abeautiful canvas."
+    ],
+    "overflow": false,
+    "path": "/service",
+    "sections": [
+      "services"
+    ],
+    "title": "Our Services | CAROLINA NAILS | Summerville, SC"
+  },
+  {
+    "activeNav": "Gallery",
+    "brokenImages": [],
+    "h1": [
+      "Our Styles."
+    ],
+    "overflow": false,
+    "path": "/gallery",
+    "sections": [
+      "gallery"
+    ],
+    "title": "Our Gallery | CAROLINA NAILS | Summerville, SC"
+  },
+  {
+    "activeNav": "Testimonials",
+    "brokenImages": [],
+    "h1": [
+      "What OurClients Say."
+    ],
+    "overflow": false,
+    "path": "/testimonials",
+    "sections": [
+      "testimonials"
+    ],
+    "title": "What Our Clients Say | CAROLINA NAILS"
+  },
+  {
+    "activeNav": "Booking",
+    "brokenImages": [],
+    "h1": [
+      "Need to makean appointment?"
+    ],
+    "overflow": false,
+    "path": "/booking",
+    "sections": [
+      "booking"
+    ],
+    "title": "Booking | CAROLINA NAILS | Summerville, SC"
+  },
+  {
+    "activeNav": "Contact",
+    "brokenImages": [],
+    "h1": [
+      "Visit Us."
+    ],
+    "overflow": false,
+    "path": "/contact",
+    "sections": [
+      "contact"
+    ],
+    "title": "Contact & Hours | CAROLINA NAILS | Summerville, SC"
+  },
+  {
+    "activeNav": "Services",
+    "brokenImages": [],
+    "h1": [
+      "You're abeautiful canvas."
+    ],
+    "overflow": false,
+    "path": "/services",
+    "sections": [
+      "services"
+    ],
+    "title": "Our Services | CAROLINA NAILS | Summerville, SC"
+  }
+]

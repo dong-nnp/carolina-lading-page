@@ -1,0 +1,37 @@
+[
+  {
+    "overflow": false,
+    "path": "/home",
+    "width": 768
+  },
+  {
+    "overflow": false,
+    "path": "/about",
+    "width": 768
+  },
+  {
+    "overflow": false,
+    "path": "/service",
+    "width": 768
+  },
+  {
+    "overflow": false,
+    "path": "/gallery",
+    "width": 768
+  },
+  {
+    "overflow": false,
+    "path": "/testimonials",
+    "width": 768
+  },
+  {
+    "overflow": false,
+    "path": "/booking",
+    "width": 768
+  },
+  {
+    "overflow": false,
+    "path": "/contact",
+    "width": 768
+  }
+]

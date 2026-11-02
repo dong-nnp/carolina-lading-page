@@ -1,0 +1,30 @@
+[
+  {
+    "clientWidth": 360,
+    "fonts": "loaded",
+    "noHorizontalOverflow": true,
+    "scrollWidth": 360,
+    "viewport": 375
+  },
+  {
+    "clientWidth": 375,
+    "fonts": "loaded",
+    "noHorizontalOverflow": true,
+    "scrollWidth": 375,
+    "viewport": 390
+  },
+  {
+    "clientWidth": 753,
+    "fonts": "loaded",
+    "noHorizontalOverflow": true,
+    "scrollWidth": 753,
+    "viewport": 768
+  },
+  {
+    "clientWidth": 1425,
+    "fonts": "loaded",
+    "noHorizontalOverflow": true,
+    "scrollWidth": 1425,
+    "viewport": 1440
+  }
+]

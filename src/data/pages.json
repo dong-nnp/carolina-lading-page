@@ -1,0 +1,44 @@
+[
+  {
+    "path": "home",
+    "label": "Home",
+    "title": "CAROLINA NAILS | Nail Salon in Summerville, SC",
+    "description": "The Best Service. The Best Styles. Explore CAROLINA NAILS in Summerville, SC and book your appointment."
+  },
+  {
+    "path": "about",
+    "label": "About",
+    "title": "About Us | CAROLINA NAILS | Summerville, SC",
+    "description": "Read about CAROLINA NAILS, our manicure and pedicure services, sanitation and customer care in Summerville, SC."
+  },
+  {
+    "path": "service",
+    "label": "Services",
+    "title": "Our Services | CAROLINA NAILS | Summerville, SC",
+    "description": "Explore the full CAROLINA NAILS menu: manicure, gel extensions, artificial nails, pedicure, kid services, waxing and additional services."
+  },
+  {
+    "path": "gallery",
+    "label": "Gallery",
+    "title": "Our Gallery | CAROLINA NAILS | Summerville, SC",
+    "description": "Explore nail styles and recent designs at CAROLINA NAILS in Summerville, SC."
+  },
+  {
+    "path": "testimonials",
+    "label": "Testimonials",
+    "title": "What Our Clients Say | CAROLINA NAILS",
+    "description": "Read client testimonials for CAROLINA NAILS in Summerville, SC, with links to their original sources."
+  },
+  {
+    "path": "booking",
+    "label": "Booking",
+    "title": "Booking | CAROLINA NAILS | Summerville, SC",
+    "description": "Book an appointment with CAROLINA NAILS online or call (843) 851-7766. Visit 1580 Old Trolley Rd, Ste F, Summerville, SC 29485."
+  },
+  {
+    "path": "contact",
+    "label": "Contact",
+    "title": "Contact & Hours | CAROLINA NAILS | Summerville, SC",
+    "description": "Visit CAROLINA NAILS at 1580 Old Trolley Rd, Ste F, Summerville, SC 29485. Find hours, directions or call (843) 851-7766."
+  }
+]

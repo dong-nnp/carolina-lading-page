@@ -1,0 +1,356 @@
+{
+  "tagline": "The Best Service. The Best Styles.",
+  "about": [
+    "Located at a beautiful in SUMMERVILLE, SC 29485, CAROLINA NAILS is a regular nail salon for everyone, as we always try our best to deliver the highest level of customer satisfaction.",
+    "Our nail salon built our nail business by going above and beyond for each and every one of our customers. We take pride in providing quality Manicure and Pedicure services. We strive in providing you with excellent services and professionalism. We want you to enjoy and feel relax when you are in our nail salon. We stay late and come in early; give clients what they want then some to keep customers coming back, we do use top-of-the-line sanitation products, plus we stay update with the current trends and innovations, and we pass the information on to our clients.",
+    "Sanitation is always on top of our priorities. We strictly implement the sanitation guidelines for beauty spas to ensure clients’ safety. Along with the standard hygiene procedures, all the products we use in the salon are from the most famous manufacturers. That would bring the highest quality services for clients.",
+    "Enjoy our wide range of services in a cozy and luxurious environment. We look forward to serving you!"
+  ],
+  "locationStory": "Located in the hub of 1580 OLD TROLLEY RD, STE F, Carolina Nails is a best salon in town born with the mission to deliver nail beauty and turn every nail set into a shiny pearl in the ocean.If you want to give us a go, then Carolina Nails is located at 1580 OLD TROLLEY RD, STE F, SUMMERVILLE, SC 29485. See ya then!",
+  "serviceIntro": "You're a beautiful canvas, and we're all about helping your inner beauty emerge. We create exclusive looks inspired by your personal style, event needs, and taste. Our team uses their eye for detail and high-quality salon products to deliver a range of services.",
+  "groups": [
+    {
+      "name": "MANICURE",
+      "items": [
+        {
+          "name": "Regular Manicure",
+          "price": "$"
+        },
+        {
+          "name": "Gel Manicure",
+          "price": "$"
+        },
+        {
+          "name": "Gel Add on",
+          "price": "$"
+        }
+      ]
+    },
+    {
+      "name": "GEL EXTENSIONS",
+      "items": [
+        {
+          "name": "Hybrid Gel Full Set",
+          "price": "$"
+        },
+        {
+          "name": "Hybrid Gel Fill In",
+          "price": "$"
+        },
+        {
+          "name": "Builder Gel Full Set",
+          "price": "$"
+        },
+        {
+          "name": "Builder Gel Fill In",
+          "price": "$"
+        },
+        {
+          "name": "Gel X",
+          "price": "$"
+        }
+      ]
+    },
+    {
+      "name": "ARTIFICIAL NAILS",
+      "items": [
+        {
+          "name": "Color Dip Powder",
+          "price": "$"
+        },
+        {
+          "name": "Pink & White Dip",
+          "price": "$"
+        },
+        {
+          "name": "Ombré",
+          "price": "$"
+        },
+        {
+          "name": "Acrylic Full Set",
+          "price": "$"
+        },
+        {
+          "name": "Acrylic  Fill In",
+          "price": "$"
+        },
+        {
+          "name": "Acrylic w/Gel Full Set",
+          "price": "$"
+        },
+        {
+          "name": "Acrylic w/Gel Fill In",
+          "price": "$"
+        },
+        {
+          "name": "Gel Powder Full Set",
+          "price": "$"
+        },
+        {
+          "name": "Gel Powder Fill In",
+          "price": "$"
+        },
+        {
+          "name": "Gel Polish Add on",
+          "price": "$"
+        }
+      ]
+    },
+    {
+      "name": "PEDICURE",
+      "items": [
+        {
+          "name": "VIP Diamond Pedicure",
+          "price": "$"
+        },
+        {
+          "name": "Vocano Spa Pedicure",
+          "price": "$"
+        },
+        {
+          "name": "Collagen Spa Pedicure",
+          "price": "$"
+        },
+        {
+          "name": "Golden Mystique Pedicure",
+          "price": "$"
+        },
+        {
+          "name": "Organic Spa Pedicure",
+          "price": "$"
+        },
+        {
+          "name": "Milk & Honey Pedicure Spa",
+          "price": "$"
+        },
+        {
+          "name": "Jelly Pedicure",
+          "price": "$"
+        },
+        {
+          "name": "Deluxe Spa Pedicure",
+          "price": "$"
+        },
+        {
+          "name": "Regular Spa Pedicure",
+          "price": "$"
+        },
+        {
+          "heading": "Add Ons"
+        },
+        {
+          "name": "More For Men Service",
+          "price": "$"
+        },
+        {
+          "name": "Add Gel",
+          "price": "$"
+        },
+        {
+          "name": "Collagen Mask",
+          "price": "$"
+        },
+        {
+          "name": "Paraffin Wax",
+          "price": "$"
+        },
+        {
+          "name": "Candle Massage",
+          "price": "$"
+        }
+      ]
+    },
+    {
+      "name": "KID SERVICES",
+      "items": [
+        {
+          "name": "Spa Manicure",
+          "price": "$"
+        },
+        {
+          "name": "Spa Pedicure",
+          "price": "$"
+        },
+        {
+          "name": "Toes Gel Polish",
+          "price": "$"
+        },
+        {
+          "name": "Hand Gel Polish",
+          "price": "$"
+        },
+        {
+          "name": "Hand Nails Polish",
+          "price": "$"
+        },
+        {
+          "name": "Toes Nails Polish",
+          "price": "$"
+        }
+      ]
+    },
+    {
+      "name": "WAXING SERVICES",
+      "items": [
+        {
+          "name": "Eye Brow Wax",
+          "price": "$"
+        },
+        {
+          "name": "Chin Wax",
+          "price": "$"
+        },
+        {
+          "name": "Lip Wax",
+          "price": "$"
+        },
+        {
+          "name": "Under Arms",
+          "price": "$"
+        },
+        {
+          "name": "Half Arms",
+          "price": "$"
+        },
+        {
+          "name": "Full Arms",
+          "price": "$"
+        },
+        {
+          "name": "Half Legs",
+          "price": "$"
+        },
+        {
+          "name": "Full Legs",
+          "price": "$"
+        },
+        {
+          "name": "Full Face",
+          "price": "$"
+        },
+        {
+          "name": "Eye Brow Threading",
+          "price": "$"
+        },
+        {
+          "name": "Chin Threading",
+          "price": "$"
+        },
+        {
+          "name": "Lip Threading",
+          "price": "$"
+        },
+        {
+          "name": "Full Face Threading",
+          "price": "$"
+        }
+      ]
+    },
+    {
+      "name": "ADDITIONAL SERVICES",
+      "items": [
+        {
+          "name": "Toes Nails Cut",
+          "price": "$"
+        },
+        {
+          "name": "Design",
+          "price": "$"
+        },
+        {
+          "name": "French Tip",
+          "price": "$"
+        },
+        {
+          "name": "Nails Shape Stype",
+          "price": "$"
+        },
+        {
+          "name": "Toe Nails Acrylic",
+          "price": "$"
+        },
+        {
+          "name": "Remove",
+          "price": "$"
+        },
+        {
+          "name": "Nails Fix",
+          "price": "$"
+        },
+        {
+          "name": "Hand Polish Change",
+          "price": "$"
+        },
+        {
+          "name": "Toes Polish Change",
+          "price": "$"
+        },
+        {
+          "name": "Gel Polish Change Hands",
+          "price": "$"
+        },
+        {
+          "name": "Gel Polish Change Toes",
+          "price": "$"
+        },
+        {
+          "name": "For Men Service",
+          "price": "$"
+        },
+        {
+          "name": "Chrome",
+          "price": "$"
+        },
+        {
+          "name": "Collagen Mask",
+          "price": "$"
+        },
+        {
+          "name": "Paraffin Wax",
+          "price": "$"
+        },
+        {
+          "name": "Candle Massage",
+          "price": "$"
+        }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Julie Ritchie",
+      "quote": "I just had the absolute best manicure and pedicure with one of the new artists and Carolina Nails! If you are needing a little extra attention and pampering, I highly recommend Ryan!!! And remember to always tip in cash if you can! ❤️  💅🏼 ",
+      "href": "https://www.google.com/maps/contrib/109933505812779993936?hl=vi&ved=1t:31294&ictx=111"
+    },
+    {
+      "name": "Luann Vega",
+      "quote": "Everyone here will do an amazing job! They are friendly, and take pride in their work ❤️❤️",
+      "href": "https://www.google.com/maps/contrib/113543285054190911422?hl=vi&ved=1t:31294&ictx=111"
+    },
+    {
+      "name": "Angie English",
+      "quote": "Absolutely the best place in town!  My nails look so good i request clear polish only.  Many people have complemented my nails and thought they were natural ❤️. ",
+      "href": "https://www.google.com/maps/contrib/108511454587466285611?hl=vi&ved=1t:31294&ictx=111"
+    },
+    {
+      "name": "Michelle Barnes",
+      "quote": "Carolina Nail is hands down the best! Arpita is my go-to nail girl, and she does an amazing job every single time. I always leave feeling so happy with her work. The entire team of technicians is fantastic and really makes this a wonderful place to visit. Highly recommend if you're looking for top-notch service and beautiful results!",
+      "href": "https://www.google.com/maps/contrib/105599555100104608002?hl=vi&ved=1t:31294&ictx=111",
+      "galleryQuote": "Carolina Nail is hands down the best! Arpita is my go-to nail girl, and she does an amazing job every single time. I always leave feeling so happy with her work. The entire team of technicians is fantastic and really makes this a wonderful place to visit. Highly recommend if you're looking for top-notch service and beautiful results ❤❤❤ !"
+    },
+    {
+      "name": "Elena Loomis",
+      "quote": "Stephen does a great job everytime. He makes sure you like them and is very appreciative of any compliments and feedback ❤️",
+      "href": "https://www.google.com/maps/contrib/100969609735817206424?hl=vi&ved=1t:31294&ictx=111"
+    },
+    {
+      "name": "Angela Todd",
+      "quote": "Absolutely love my pedicure! Great service and very accommodating as I'm in a wheelchair and currently have a broken pelvis. Very easy and tentative to my needs which made for a very relaxing pedicure!",
+      "href": "https://www.google.com/maps/contrib/103625666087688727759?hl=vi&ved=1t:31294&ictx=111"
+    }
+  ],
+  "contactIntro": "We are located at 1580 OLD TROLLEY RD, STE F, SUMMERVILLE, SC 29485. We're looking forward to your visit!",
+  "appointmentText": "Call us to make book an appointment",
+  "originalHomeHours": "Mon – Sat: 9:30 AM- 7PM | Sun: 11 PM – 6 PM",
+  "mapEmbed": "https://maps-api-ssl.google.com/maps?hl=en-US&ll=32.966097,-80.167775&output=embed&q=1580+Old+Trolley+Rd+f,+Summerville,+SC+29485,+USA+(1580+Old+Trolley+Rd+f)&z=16"
+}

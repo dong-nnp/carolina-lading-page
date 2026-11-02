@@ -1,0 +1,112 @@
+[
+  {
+    "file": "/images/hero.webp",
+    "source": "Z web 1 (5).jpg",
+    "format": "webp",
+    "width": 2400,
+    "height": 1600,
+    "channels": 3,
+    "premultiplied": false,
+    "hasAlpha": false,
+    "size": 212878
+  },
+  {
+    "file": "/images/about.webp",
+    "source": "nail 170424 (24).jpg",
+    "format": "webp",
+    "width": 1000,
+    "height": 1250,
+    "channels": 3,
+    "premultiplied": false,
+    "hasAlpha": false,
+    "size": 84898
+  },
+  {
+    "file": "/images/gallery-1.webp",
+    "source": "nail 170424 (3).jpg",
+    "format": "webp",
+    "width": 1000,
+    "height": 993,
+    "channels": 3,
+    "premultiplied": false,
+    "hasAlpha": false,
+    "size": 50770
+  },
+  {
+    "file": "/images/gallery-2.webp",
+    "source": "nail 18112025 (11).jpg",
+    "format": "webp",
+    "width": 1000,
+    "height": 1000,
+    "channels": 3,
+    "premultiplied": false,
+    "hasAlpha": false,
+    "size": 73538
+  },
+  {
+    "file": "/images/gallery-3.webp",
+    "source": "nail 170424 (25).jpg",
+    "format": "webp",
+    "width": 1000,
+    "height": 1250,
+    "channels": 3,
+    "premultiplied": false,
+    "hasAlpha": false,
+    "size": 109354
+  },
+  {
+    "file": "/images/gallery-4.webp",
+    "source": "nail 17042024 (39).jpg",
+    "format": "webp",
+    "width": 1000,
+    "height": 1045,
+    "channels": 3,
+    "premultiplied": false,
+    "hasAlpha": false,
+    "size": 76544
+  },
+  {
+    "file": "/images/gallery-5.webp",
+    "source": "nail 170424 (7).jpg",
+    "format": "webp",
+    "width": 1000,
+    "height": 1205,
+    "channels": 3,
+    "premultiplied": false,
+    "hasAlpha": false,
+    "size": 64406
+  },
+  {
+    "file": "/images/gallery-6.webp",
+    "source": "warrp (40).jpg",
+    "format": "webp",
+    "width": 564,
+    "height": 564,
+    "channels": 3,
+    "premultiplied": false,
+    "hasAlpha": false,
+    "size": 35040
+  },
+  {
+    "file": "/images/gallery-7.webp",
+    "source": "nail 170424 (28).jpg",
+    "format": "webp",
+    "width": 1000,
+    "height": 1250,
+    "channels": 3,
+    "premultiplied": false,
+    "hasAlpha": false,
+    "size": 91740
+  },
+  {
+    "file": "/images/gallery-8.webp",
+    "source": "nail 18112025 (6).jpg",
+    "format": "webp",
+    "width": 1000,
+    "height": 1000,
+    "channels": 3,
+    "premultiplied": false,
+    "hasAlpha": false,
+    "size": 89100
+  }
+]
