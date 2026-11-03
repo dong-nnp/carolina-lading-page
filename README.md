@@ -71,3 +71,5 @@ Services hiển thị sẵn cả 67 mục, không còn accordion hoặc nút +/�
 ## Logo hiện tại
 
 Logo mới ngày 04/11/2026: `public/images/carolina-logo-original.jpg` (bản gốc do người dùng cung cấp), `carolina-logo-gold.webp` (Header) và `public/favicon-carolina.png`. Có thể tái tạo hai bản tối ưu bằng `node scripts/prepare-logo.mjs`. Không cần truy cập thư mục Downloads khi chạy/build website.
+
+Logo đã được tách nền vuông bên ngoài: master `public/images/carolina-logo-transparent.png`, Header `public/images/carolina-logo-transparent.webp`, favicon `public/favicon-carolina-transparent.png`. Lệnh `node scripts/prepare-logo.mjs` dùng master PNG này và giữ alpha; JPG gốc vẫn lưu riêng. Prompt chỉnh ảnh nằm trong `docs/LOGO-TRANSPARENCY.md`.

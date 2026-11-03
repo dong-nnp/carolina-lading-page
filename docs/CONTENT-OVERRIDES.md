@@ -20,3 +20,5 @@ Services chuyển sang danh sách hiển thị sẵn toàn bộ 67 mục. Social
 ## Logo mới 04/11/2026
 
 Logo hiện tại là ảnh `carolina-logo.jpg` do người dùng cung cấp ngày 04/11/2026, thay thế logo nền trắng từ nguồn ban đầu. Dùng cho Header chung và favicon; footer vẫn không có logo. Bản gốc và các bản tối ưu nằm trong project, giữ đầy đủ nội dung, màu sắc và tỷ lệ.
+
+Logo hiện tại dùng bản tách nền trong suốt ngoài vòng vàng, tạo từ ảnh JPG người dùng cung cấp. File master `public/images/carolina-logo-transparent.png`; Header WebP và favicon giữ kênh alpha. Xem `LOGO-TRANSPARENCY.md`.

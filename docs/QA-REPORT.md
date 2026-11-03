@@ -80,3 +80,7 @@ Footer chung giữ `CAROLINA NAILS` và đã khôi phục nguyên địa chỉ `
 - Bản web 256×256 WebP (~12.5 KB), favicon 64×64 PNG; chỉ resize, không crop, không đổi màu, không vẽ lại. Header dùng object-fit contain, hiển thị 80×80 desktop / 62×62 mobile.
 - Build TypeScript/Vite PASS. Browser 390/1440 px: ảnh tải thành công, đúng tỷ lệ 1:1, favicon mới, không cuộn ngang, console không có warning/error.
 - Asset mới dùng tên riêng để tránh cache logo cũ; file logo cũ giữ làm lịch sử, không còn được Header tham chiếu. Chi tiết trong `logo-assets.json`.
+
+## Logo nền trong suốt 04/11/2026
+
+Đã bỏ nền đen hình vuông bên ngoài logo và phần phản chiếu phía dưới bằng ImageGen edit; giữ vòng vàng, chữ và nền tròn bên trong. PNG có alpha thật, đã kiểm tra góc ảnh alpha=0. Header và favicon chuyển sang tên asset mới; bản tối ưu giữ alpha. Build PASS, browser hiển thị logo không còn khối nền vuông; console không có lỗi. Prompt và chi tiết ở `LOGO-TRANSPARENCY.md`.

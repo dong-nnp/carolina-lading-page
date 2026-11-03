@@ -24,7 +24,7 @@ export default function Header() {
           onClick={() => setOpen(false)}
         >
           <img
-            src="/images/carolina-logo-gold.webp"
+            src="/images/carolina-logo-transparent.webp"
             alt="CAROLINA NAILS"
             width="80"
             height="80"

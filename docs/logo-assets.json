@@ -1,20 +1,21 @@
 {
-  "source": "User-provided carolina-logo.jpg (04/11/2026)",
-  "original": {
-    "file": "/images/carolina-logo-original.jpg",
-    "width": 1080,
-    "height": 1080
+  "source": "User-provided carolina-logo.jpg; exterior background extracted with ImageGen (04/11/2026)",
+  "transparentMaster": {
+    "file": "/images/carolina-logo-transparent.png",
+    "width": 1254,
+    "height": 1254
   },
+  "original": "/images/carolina-logo-original.jpg",
   "header": {
-    "file": "/images/carolina-logo-gold.webp",
+    "file": "/images/carolina-logo-transparent.webp",
     "format": "webp",
     "width": 256,
     "height": 256,
-    "channels": 3,
-    "premultiplied": false,
-    "hasAlpha": false,
-    "size": 12504
+    "channels": 4,
+    "premultiplied": true,
+    "hasAlpha": true,
+    "size": 22570
   },
-  "favicon": "/favicon-carolina.png",
-  "processing": "Resize only; preserve full image, aspect ratio and original colors."
+  "favicon": "/favicon-carolina-transparent.png",
+  "processing": "Transparent exterior, retain gold emblem and black circular interior. Web/favicons resized preserving alpha and aspect ratio."
 }
