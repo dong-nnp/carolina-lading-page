@@ -13,7 +13,7 @@ export default function Contact() {
               Visit <em>Us.</em>
             </h1>
             <h3 className="contact-brand">CAROLINA NAILS</h3>
-            <p>{content.contactIntro}</p>
+            <p>We're looking forward to your visit!</p>
             <address>
               <MapPin size={20} aria-hidden="true" />
               <a href={MAPS} target="_blank" rel="noopener noreferrer">
@@ -69,10 +69,6 @@ export default function Contact() {
               Summerville, SC <ArrowUpRight size={17} aria-hidden="true" />
             </a>
           </div>
-        </div>
-        <div className="location-story">
-          <span className="eyebrow">Carolina Nails</span>
-          <p>{content.locationStory}</p>
         </div>
       </div>
     </section>

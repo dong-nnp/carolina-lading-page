@@ -223,3 +223,7 @@ Nguồn: https://sites.google.com/view/carolinanail/contact
 - Đặt lịch: `/booking`; mọi CTA Book Now vẫn trỏ URL lldtek.
 - Giờ, địa chỉ, bản đồ và đoạn giới thiệu vị trí: `/contact`.
 - Thông tin footer trùng lặp dùng chung trên mọi trang.
+
+## Cập nhật hiển thị 03/11/2026
+
+Theo yêu cầu mới, một số đoạn ở Home/About/Contact/Footer đã được bỏ khỏi UI. Xem [CONTENT-OVERRIDES.md](CONTENT-OVERRIDES.md) để biết chính xác các ngoại lệ. Bảng trên ghi lại nguồn và vị trí ban đầu; các ngoại lệ này có ưu tiên cao hơn. Gallery hiện có 18 ảnh local.

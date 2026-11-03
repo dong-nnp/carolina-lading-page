@@ -12,10 +12,6 @@ export default function About() {
             height="1250"
             loading="lazy"
           />
-          <div className="photo-caption">
-            <span>CAROLINA NAILS</span>
-            <span>Summerville, SC</span>
-          </div>
         </div>
         <div className="about-copy">
           <span className="eyebrow">01 / About Us</span>

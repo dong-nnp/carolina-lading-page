@@ -49,3 +49,16 @@ Bản cập nhật chuyển website thành 7 trang độc lập: `/home`, `/abou
 - Cập nhật responsive image `sizes=100vw`; ảnh desktop WebP 2400×1600 (~213 KB) từ đúng ảnh local đã dùng, bản mobile 800 px giữ nguyên. Không sửa file gốc.
 - Build PASS; kiểm tra desktop 2542/1440 px và mobile 390 px: ảnh căn đều hai mép, không cuộn ngang; Header không có link CTA lldtek; menu mobile hoạt động và Escape đóng được; console không có error/warning.
 - Ảnh mới: `screenshots/multipage/hero-centered-wide.jpg`, `hero-centered-desktop.jpg`, `hero-centered-mobile.jpg`.
+
+## Cập nhật 03/11/2026 — tinh gọn nội dung và mở rộng Gallery
+
+- Home: bỏ eyebrow thương hiệu/địa phương trên About Us. About: bỏ caption dưới ảnh.
+- Footer dùng chung mọi trang: không còn logo, dòng Summerville/ZIP hoặc nhắc Call or text; địa chỉ footer chỉ hiển thị đường/suite. Liên kết mạng xã hội 16 px desktop, 15 px mobile; nút nổi không che chúng (socialBottom ~704 px, Booking top 746 px ở 390×844).
+- Contact: bỏ câu giới thiệu địa chỉ trùng và toàn bộ khối location story, giữ thông tin liên hệ riêng + giờ + bản đồ.
+- Gallery: thêm chính xác 10 ảnh từ thư mục local cũ, tổng 18 ảnh riêng biệt. Copy/tối ưu WebP; lazy loading và lightbox giữ nguyên. 18/18 ảnh tải thành công; kiểm tra ảnh 18 → Next vòng về 1 → Previous về 18, Escape/Close hoạt động.
+- Build PASS. Không cuộn ngang trên 375/390/768/1440; footer không có logo, đúng cỡ social. Console production không có warning/error.
+- Các thay đổi bỏ nội dung được ghi ở `CONTENT-OVERRIDES.md`; snapshot nguồn giữ nguyên. Đối chiếu dữ liệu gốc vẫn PASS.
+
+## Xác nhận mới nhất — giữ địa chỉ đầy đủ ở footer
+
+Footer chung giữ `CAROLINA NAILS` và đã khôi phục nguyên địa chỉ `1580 OLD TROLLEY RD, STE F, SUMMERVILLE, SC 29485`. Logo và câu nhắc đặt lịch vẫn bỏ theo yêu cầu trước. Production build PASS.

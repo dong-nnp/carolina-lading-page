@@ -59,3 +59,7 @@ Lệnh này đối chiếu 67 dòng dịch vụ, 6 đánh giá, phiên bản Gal
 - Tất cả Booking dùng URL lldtek do người dùng cung cấp; Call dùng `tel:+18438517766`. Không có form gửi giả.
 - Chưa xuất bản lên hosting công khai; đây là project local hoàn chỉnh kèm build production.
 
+
+## Điều chỉnh nội dung 03/11/2026
+
+Xem `docs/CONTENT-OVERRIDES.md` cho các đoạn người dùng yêu cầu bỏ khỏi giao diện. Gallery hiện có 18 ảnh, chỉnh danh sách tại `src/data/gallery.json`. Ảnh mới đã nằm trong project.

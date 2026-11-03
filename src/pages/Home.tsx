@@ -56,7 +56,6 @@ export default function Home() {
       </div>
       <section className="section home-directory">
         <div className="container">
-          <span className="eyebrow">CAROLINA NAILS / Summerville, SC</span>
           <div className="home-intro">
             <h2>
               About <em>Us.</em>

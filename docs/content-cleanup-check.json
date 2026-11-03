@@ -1,0 +1,32 @@
+[
+  {
+    "aboutCaption": false,
+    "contactIntroRemoved": true,
+    "footerAppointmentRemoved": true,
+    "footerBrandTaglineRemoved": true,
+    "footerLogos": 0,
+    "homeEyebrow": false,
+    "locationStoryRemoved": true,
+    "path": "/home"
+  },
+  {
+    "aboutCaption": false,
+    "contactIntroRemoved": true,
+    "footerAppointmentRemoved": true,
+    "footerBrandTaglineRemoved": true,
+    "footerLogos": 0,
+    "homeEyebrow": false,
+    "locationStoryRemoved": true,
+    "path": "/about"
+  },
+  {
+    "aboutCaption": false,
+    "contactIntroRemoved": true,
+    "footerAppointmentRemoved": true,
+    "footerBrandTaglineRemoved": true,
+    "footerLogos": 0,
+    "homeEyebrow": false,
+    "locationStoryRemoved": true,
+    "path": "/contact"
+  }
+]

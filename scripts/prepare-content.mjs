@@ -68,6 +68,16 @@ const selected = [
   ["gallery-6", "warrp (40).jpg", 1000],
   ["gallery-7", "nail 170424 (28).jpg", 1000],
   ["gallery-8", "nail 18112025 (6).jpg", 1000],
+  ["gallery-9", "nail 18112025 (1).jpg", 1000],
+  ["gallery-10", "nail 18112025 (10).jpg", 1000],
+  ["gallery-11", "nail 18112025 (12).jpg", 1000],
+  ["gallery-12", "nail 18112025 (3).jpg", 1000],
+  ["gallery-13", "nail 18112025 (4).jpg", 1000],
+  ["gallery-14", "nail 18112025 (9).jpg", 1000],
+  ["gallery-15", "warrp (12).jpg", 1000],
+  ["gallery-16", "warrp (20).jpg", 1000],
+  ["gallery-17", "warrp (47).jpg", 1000],
+  ["gallery-18", "warrp (48).jpg", 1000],
 ];
 const manifest = [];
 for (const [name, source, width] of selected) {

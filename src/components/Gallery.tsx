@@ -1,33 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowDownRight, ArrowLeft, ArrowRight, Plus, X } from "lucide-react";
-const images = [
-  {
-    src: "/images/gallery-1.webp",
-    alt: "Berry nails with floral and sparkling details",
-  },
-  {
-    src: "/images/gallery-2.webp",
-    alt: "Glossy dark brown nails against a knit sleeve",
-  },
-  { src: "/images/gallery-3.webp", alt: "Black nails with detailed nail art" },
-  {
-    src: "/images/gallery-4.webp",
-    alt: "Soft pink and white nails with floral details",
-  },
-  {
-    src: "/images/gallery-5.webp",
-    alt: "Pale pink nails with delicate accents",
-  },
-  {
-    src: "/images/gallery-6.webp",
-    alt: "Lavender nails with curved white details",
-  },
-  { src: "/images/gallery-7.webp", alt: "Nude nails with red accents" },
-  {
-    src: "/images/gallery-8.webp",
-    alt: "Glossy pink nails against a knit sleeve",
-  },
-];
+import images from "../data/gallery.json";
 export default function Gallery() {
   const [index, setIndex] = useState<number | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -78,7 +51,7 @@ export default function Gallery() {
                 <Plus size={22} aria-hidden="true" />
               </span>
               <span className="image-number" aria-hidden="true">
-                0{i + 1}
+                {String(i + 1).padStart(2, "0")}
               </span>
             </button>
           ))}
