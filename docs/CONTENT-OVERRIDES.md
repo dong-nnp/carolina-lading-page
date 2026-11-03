@@ -16,3 +16,7 @@ Các đoạn đã bỏ vẫn tồn tại trong `docs/source/` và một số tr�
 ## Yêu cầu bố cục mới nhất
 
 Services chuyển sang danh sách hiển thị sẵn toàn bộ 67 mục. Social links chuyển ra khỏi footer thành hàng riêng ngay trước footer. Tên CAROLINA NAILS và địa chỉ đầy đủ được nhóm cùng icon địa chỉ ở footer; tên đứng trên địa chỉ. Các icon social dùng màu đỏ.
+
+## Logo mới 04/11/2026
+
+Logo hiện tại là ảnh `carolina-logo.jpg` do người dùng cung cấp ngày 04/11/2026, thay thế logo nền trắng từ nguồn ban đầu. Dùng cho Header chung và favicon; footer vẫn không có logo. Bản gốc và các bản tối ưu nằm trong project, giữ đầy đủ nội dung, màu sắc và tỷ lệ.

@@ -72,3 +72,11 @@ Footer chung giữ `CAROLINA NAILS` và đã khôi phục nguyên địa chỉ `
 - Browser PASS ở 375/390/768/1440: 67 dòng có kích thước hiển thị, 0 nút trong nhóm dịch vụ, 0 nhóm hidden, 0 cuộn ngang. Xác minh layout footer/social trên cả 7 trang; tất cả đúng vị trí, không có bản sao ở footer.
 - Build TypeScript/Vite PASS. Console không có warning/error. Chi tiết trong `static-services-check.json`, `social-footer-layout-check.json`.
 - Ảnh mới: `screenshots/multipage/services-always-open-desktop.jpg`, `services-always-open-full.jpg`, `social-above-footer-desktop.jpg`, `social-above-footer-mobile.jpg`.
+
+## Thay logo 04/11/2026
+
+- Theo ảnh `carolina-logo.jpg` mới do người dùng cung cấp, Header và favicon chuyển sang logo chữ vàng trên nền đen. Áp dụng chung trên tất cả các trang.
+- Bản JPG nguyên vẹn lưu ở `public/images/carolina-logo-original.jpg`; SHA-256 trùng file được cung cấp. File trong Downloads không bị sửa.
+- Bản web 256×256 WebP (~12.5 KB), favicon 64×64 PNG; chỉ resize, không crop, không đổi màu, không vẽ lại. Header dùng object-fit contain, hiển thị 80×80 desktop / 62×62 mobile.
+- Build TypeScript/Vite PASS. Browser 390/1440 px: ảnh tải thành công, đúng tỷ lệ 1:1, favicon mới, không cuộn ngang, console không có warning/error.
+- Asset mới dùng tên riêng để tránh cache logo cũ; file logo cũ giữ làm lịch sử, không còn được Header tham chiếu. Chi tiết trong `logo-assets.json`.

@@ -1,0 +1,20 @@
+{
+  "source": "User-provided carolina-logo.jpg (04/11/2026)",
+  "original": {
+    "file": "/images/carolina-logo-original.jpg",
+    "width": 1080,
+    "height": 1080
+  },
+  "header": {
+    "file": "/images/carolina-logo-gold.webp",
+    "format": "webp",
+    "width": 256,
+    "height": 256,
+    "channels": 3,
+    "premultiplied": false,
+    "hasAlpha": false,
+    "size": 12504
+  },
+  "favicon": "/favicon-carolina.png",
+  "processing": "Resize only; preserve full image, aspect ratio and original colors."
+}

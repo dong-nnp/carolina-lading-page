@@ -67,3 +67,7 @@ Xem `docs/CONTENT-OVERRIDES.md` cho các đoạn người dùng yêu cầu bỏ 
 ## Hiển thị Services và social links
 
 Services hiển thị sẵn cả 67 mục, không còn accordion hoặc nút +/−. `src/components/SocialLinks.tsx` là hàng mạng xã hội riêng ở cuối nội dung mỗi trang, ngay trên Footer. Footer đặt icon địa chỉ trước CAROLINA NAILS, địa chỉ đầy đủ bên dưới.
+
+## Logo hiện tại
+
+Logo mới ngày 04/11/2026: `public/images/carolina-logo-original.jpg` (bản gốc do người dùng cung cấp), `carolina-logo-gold.webp` (Header) và `public/favicon-carolina.png`. Có thể tái tạo hai bản tối ưu bằng `node scripts/prepare-logo.mjs`. Không cần truy cập thư mục Downloads khi chạy/build website.

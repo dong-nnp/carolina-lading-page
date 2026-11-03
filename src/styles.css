@@ -205,8 +205,8 @@ section[id] {
   flex-shrink: 0;
 }
 .brand img {
-  width: 64px;
-  height: 64px;
+  width: 80px;
+  height: 80px;
   object-fit: contain;
 }
 .navigation {
@@ -993,8 +993,8 @@ section[id] {
     height: 82px;
   }
   .brand img {
-    width: 56px;
-    height: 56px;
+    width: 68px;
+    height: 68px;
   }
   .menu-toggle {
     display: flex;
@@ -1143,8 +1143,8 @@ section[id] {
     gap: 15px;
   }
   .brand img {
-    width: 52px;
-    height: 52px;
+    width: 62px;
+    height: 62px;
   }
   .header-actions {
     gap: 8px;

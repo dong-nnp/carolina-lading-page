@@ -95,18 +95,7 @@ for (const [name, source, width] of selected) {
       .webp({ quality: 85 })
       .toFile("public/images/hero-small.webp");
 }
-await fs.copyFile(
-  "C:/dongnnp/study-work/TMS/Logo icon/Logo icon/Carolina.png",
-  "public/images/Carolina-original.png",
-);
-await sharp("public/images/Carolina-original.png")
-  .trim()
-  .png()
-  .toFile("public/images/carolina-logo.png");
-await sharp("public/images/carolina-logo.png")
-  .resize(64, 64)
-  .png()
-  .toFile("public/favicon.png");
+await import("./prepare-logo.mjs");
 await fs.writeFile("docs/assets.json", JSON.stringify(manifest, null, 2));
 console.log({
   services: groups.reduce(
