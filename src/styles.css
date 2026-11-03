@@ -422,10 +422,10 @@ section[id] {
 .service-group {
   border-bottom: 1px solid var(--line);
 }
-.service-group h3 {
+.service-heading {
   margin: 0;
 }
-.service-group h3 button {
+.service-heading {
   display: flex;
   align-items: center;
   gap: 20px;
@@ -436,10 +436,6 @@ section[id] {
   font-family: "Cormorant Garamond", serif;
   font-size: 27px;
 }
-.service-group h3 button > svg {
-  margin-left: auto;
-  color: #c65b6c;
-}
 .service-number {
   font-family: "Manrope", sans-serif;
   font-size: 9px;
@@ -449,9 +445,6 @@ section[id] {
 }
 .service-items {
   padding: 0 0 24px 35px;
-}
-.service-items[hidden] {
-  display: none;
 }
 .service-row {
   display: flex;
@@ -468,7 +461,7 @@ section[id] {
   min-width: 16px;
   text-align: right;
 }
-.service-items h4 {
+.service-items h3 {
   font-family: "Cormorant Garamond", serif;
   font-size: 23px;
   font-weight: 400;
@@ -1078,7 +1071,7 @@ section[id] {
   .services-intro p {
     font-size: 12px;
   }
-  .service-group h3 button {
+  .service-heading {
     font-size: 24px;
     gap: 14px;
   }
@@ -1301,7 +1294,7 @@ section[id] {
   .services-index {
     display: none;
   }
-  .service-group h3 button {
+  .service-heading {
     font-size: 26px;
     padding: 21px 0;
     gap: 15px;
@@ -1696,5 +1689,117 @@ section[id] {
   .footer-clean .socials a {
     font-size: 15px;
     gap: 7px;
+  }
+}
+
+/* Always-visible service menu and a separate social section above the footer. */
+.service-heading {
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+.social-section {
+  padding: 32px 0 42px;
+  background: #0b0b0d;
+}
+.social-section .socials {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px 44px;
+}
+.social-section .socials a {
+  gap: 12px;
+  min-height: 48px;
+  font-size: 16px;
+  color: var(--cream);
+}
+.social-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  color: #df4961;
+  background: #b51f3612;
+  border: 1px solid #b51f3666;
+  border-radius: 50%;
+  transition:
+    background 0.2s,
+    border-color 0.2s;
+}
+.social-arrow {
+  color: #bfa9ad;
+}
+.social-section .socials a:hover .social-icon {
+  background: #b51f3630;
+  border-color: #df4961;
+}
+.home-directory {
+  padding-bottom: 40px;
+}
+.footer-clean .footer-main {
+  padding-bottom: 0;
+}
+.footer-identity {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+.footer-identity > svg {
+  color: #df4961;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+.footer-salon-name {
+  color: var(--cream);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+.footer-identity a {
+  display: block;
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 420px;
+  color: var(--muted);
+}
+.footer-identity a:hover {
+  color: var(--cream);
+}
+@media (max-width: 600px) {
+  .social-section {
+    padding: 26px 0 34px;
+  }
+  .social-section .socials {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 12px;
+  }
+  .social-section .socials a {
+    gap: 7px;
+    font-size: 15px;
+  }
+  .social-icon {
+    width: 36px;
+    height: 36px;
+  }
+  .social-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+  .social-arrow {
+    display: none;
+  }
+  .footer-identity {
+    gap: 12px;
+  }
+  .footer-identity a {
+    font-size: 12px;
+  }
+  .footer-identity > svg {
+    width: 24px;
   }
 }

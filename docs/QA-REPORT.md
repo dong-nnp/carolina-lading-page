@@ -62,3 +62,13 @@ Bản cập nhật chuyển website thành 7 trang độc lập: `/home`, `/abou
 ## Xác nhận mới nhất — giữ địa chỉ đầy đủ ở footer
 
 Footer chung giữ `CAROLINA NAILS` và đã khôi phục nguyên địa chỉ `1580 OLD TROLLEY RD, STE F, SUMMERVILLE, SC 29485`. Logo và câu nhắc đặt lịch vẫn bỏ theo yêu cầu trước. Production build PASS.
+
+## Cập nhật — Services và vị trí mạng xã hội
+
+- Trang `/service` và `/services`: luôn hiển thị đủ 7 nhóm / 67 dòng dịch vụ và Add Ons. Đã loại bỏ state accordion, nút +/−, hidden và aria-expanded tương ứng. Các nhóm dùng heading tĩnh và giá vẫn là `$`.
+- Mạng xã hội được chuyển thành `SocialLinks` riêng ở cuối `main`, phía trên và ngoài Footer, dùng chung trên cả 7 trang. Trên Home, nó nằm sau các liên kết What Our Clients Say / Our Booking / Hours & Appointments.
+- Icon mạng xã hội màu đỏ #DF4961, nhãn giữ cỡ 16 px desktop / 15 px mobile; URL và rel an toàn giữ nguyên. Footer không còn bản sao mạng xã hội.
+- Footer: icon MapPin đỏ đứng trước CAROLINA NAILS; địa chỉ đầy đủ nằm dưới tên. Không có logo footer hoặc câu nhắc đặt lịch.
+- Browser PASS ở 375/390/768/1440: 67 dòng có kích thước hiển thị, 0 nút trong nhóm dịch vụ, 0 nhóm hidden, 0 cuộn ngang. Xác minh layout footer/social trên cả 7 trang; tất cả đúng vị trí, không có bản sao ở footer.
+- Build TypeScript/Vite PASS. Console không có warning/error. Chi tiết trong `static-services-check.json`, `social-footer-layout-check.json`.
+- Ảnh mới: `screenshots/multipage/services-always-open-desktop.jpg`, `services-always-open-full.jpg`, `social-above-footer-desktop.jpg`, `social-above-footer-mobile.jpg`.

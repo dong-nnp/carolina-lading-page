@@ -1,0 +1,65 @@
+[
+  {
+    "fullAddress": "1580 OLD TROLLEY RD, STE F, SUMMERVILLE, SC 29485",
+    "iconBeforeName": true,
+    "iconColor": "rgb(223, 73, 97)",
+    "nameAboveAddress": true,
+    "path": "/home",
+    "socialCount": 4,
+    "socialsInsideFooter": 0
+  },
+  {
+    "fullAddress": "1580 OLD TROLLEY RD, STE F, SUMMERVILLE, SC 29485",
+    "iconBeforeName": true,
+    "iconColor": "rgb(223, 73, 97)",
+    "nameAboveAddress": true,
+    "path": "/about",
+    "socialCount": 4,
+    "socialsInsideFooter": 0
+  },
+  {
+    "fullAddress": "1580 OLD TROLLEY RD, STE F, SUMMERVILLE, SC 29485",
+    "iconBeforeName": true,
+    "iconColor": "rgb(223, 73, 97)",
+    "nameAboveAddress": true,
+    "path": "/service",
+    "socialCount": 4,
+    "socialsInsideFooter": 0
+  },
+  {
+    "fullAddress": "1580 OLD TROLLEY RD, STE F, SUMMERVILLE, SC 29485",
+    "iconBeforeName": true,
+    "iconColor": "rgb(223, 73, 97)",
+    "nameAboveAddress": true,
+    "path": "/gallery",
+    "socialCount": 4,
+    "socialsInsideFooter": 0
+  },
+  {
+    "fullAddress": "1580 OLD TROLLEY RD, STE F, SUMMERVILLE, SC 29485",
+    "iconBeforeName": true,
+    "iconColor": "rgb(223, 73, 97)",
+    "nameAboveAddress": true,
+    "path": "/testimonials",
+    "socialCount": 4,
+    "socialsInsideFooter": 0
+  },
+  {
+    "fullAddress": "1580 OLD TROLLEY RD, STE F, SUMMERVILLE, SC 29485",
+    "iconBeforeName": true,
+    "iconColor": "rgb(223, 73, 97)",
+    "nameAboveAddress": true,
+    "path": "/booking",
+    "socialCount": 4,
+    "socialsInsideFooter": 0
+  },
+  {
+    "fullAddress": "1580 OLD TROLLEY RD, STE F, SUMMERVILLE, SC 29485",
+    "iconBeforeName": true,
+    "iconColor": "rgb(223, 73, 97)",
+    "nameAboveAddress": true,
+    "path": "/contact",
+    "socialCount": 4,
+    "socialsInsideFooter": 0
+  }
+]

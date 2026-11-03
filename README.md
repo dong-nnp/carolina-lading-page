@@ -29,7 +29,7 @@ Build production nằm trong `dist/`, mỗi trang có `index.html` riêng (ví d
 - `src/pages/`: Home, About, Testimonials, Booking, Contact.
 - `src/data/pages.json`: danh sách trang và metadata SEO.
 - `scripts/generate-pages.mjs`: tạo các HTML entry riêng trước dev/build.
-- `src/components/`: Header, Services accordion, Gallery và các nút hành động dùng chung.
+- `src/components/`: Header, menu Services hiển thị đầy đủ, Gallery và các nút hành động dùng chung.
 - `src/data/content.json`: toàn bộ đoạn giới thiệu, 67 mục dịch vụ, 6 đánh giá và phiên bản Gallery của Michelle.
 - `src/data/links.ts`: URL đặt lịch, số điện thoại, địa chỉ và mạng xã hội.
 - `src/styles.css`: màu sắc, bố cục, responsive, reduced motion và focus states.
@@ -63,3 +63,7 @@ Lệnh này đối chiếu 67 dòng dịch vụ, 6 đánh giá, phiên bản Gal
 ## Điều chỉnh nội dung 03/11/2026
 
 Xem `docs/CONTENT-OVERRIDES.md` cho các đoạn người dùng yêu cầu bỏ khỏi giao diện. Gallery hiện có 18 ảnh, chỉnh danh sách tại `src/data/gallery.json`. Ảnh mới đã nằm trong project.
+
+## Hiển thị Services và social links
+
+Services hiển thị sẵn cả 67 mục, không còn accordion hoặc nút +/−. `src/components/SocialLinks.tsx` là hàng mạng xã hội riêng ở cuối nội dung mỗi trang, ngay trên Footer. Footer đặt icon địa chỉ trước CAROLINA NAILS, địa chỉ đầy đủ bên dưới.

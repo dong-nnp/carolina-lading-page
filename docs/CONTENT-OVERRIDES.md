@@ -12,3 +12,7 @@ Các thay đổi dưới đây được người dùng yêu cầu sau lần đ�
 
 Các đoạn đã bỏ vẫn tồn tại trong `docs/source/` và một số trường `content.json` để bảo toàn nguồn, nhưng không được render ra giao diện. Bảng `CONTENT-CROSSCHECK.md` cần được đọc cùng tài liệu này.
 
+
+## Yêu cầu bố cục mới nhất
+
+Services chuyển sang danh sách hiển thị sẵn toàn bộ 67 mục. Social links chuyển ra khỏi footer thành hàng riêng ngay trước footer. Tên CAROLINA NAILS và địa chỉ đầy đủ được nhóm cùng icon địa chỉ ở footer; tên đứng trên địa chỉ. Các icon social dùng màu đỏ.

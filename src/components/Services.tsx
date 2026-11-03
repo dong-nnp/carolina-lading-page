@@ -1,14 +1,12 @@
-import { useState } from "react";
-import { Plus, Minus, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import content from "../data/content.json";
 import { BOOKING } from "../data/links";
 export default function Services() {
-  const [open, setOpen] = useState<string[]>(["MANICURE", "GEL EXTENSIONS"]);
   return (
     <section id="services" className="section services">
       <div className="container services-layout">
         <div className="services-intro">
-          <span className="eyebrow">02 / Our Services</span>
+          <span className="eyebrow">Our Services</span>
           <h1>
             You're a<br />
             <em>beautiful canvas.</em>
@@ -27,57 +25,34 @@ export default function Services() {
           </span>
         </div>
         <div className="service-menu">
-          {content.groups.map((group, i) => {
-            const expanded = open.includes(group.name);
-            const id = `service-${i}`;
-            return (
-              <div
-                className={`service-group ${expanded ? "expanded" : ""}`}
-                key={group.name}
-              >
-                <h3>
-                  <button
-                    aria-expanded={expanded}
-                    aria-controls={id}
-                    id={`${id}-trigger`}
-                    onClick={() =>
-                      setOpen((prev) =>
-                        expanded
-                          ? prev.filter((x) => x !== group.name)
-                          : [...prev, group.name],
-                      )
-                    }
-                  >
-                    <span className="service-number">0{i + 1}</span>
-                    <span>
-                      {group.name
-                        .toLowerCase()
-                        .replace(/\b\w/g, (x) => x.toUpperCase())}
-                    </span>
-                    {expanded ? <Minus size={19} /> : <Plus size={19} />}
-                  </button>
-                </h3>
-                <div
-                  className="service-items"
-                  id={id}
-                  role="region"
-                  aria-labelledby={`${id}-trigger`}
-                  hidden={!expanded}
-                >
-                  {group.items.map((item, j) =>
-                    "heading" in item ? (
-                      <h4 key={j}>{item.heading}</h4>
-                    ) : (
-                      <div className="service-row" key={j}>
-                        <span>{item.name}</span>
-                        <span>{item.price}</span>
-                      </div>
-                    ),
-                  )}
-                </div>
+          {content.groups.map((group, i) => (
+            <section
+              className="service-group"
+              key={group.name}
+              aria-labelledby={`service-${i}-heading`}
+            >
+              <h2 className="service-heading" id={`service-${i}-heading`}>
+                <span className="service-number">0{i + 1}</span>
+                <span>
+                  {group.name
+                    .toLowerCase()
+                    .replace(/\b\w/g, (x) => x.toUpperCase())}
+                </span>
+              </h2>
+              <div className="service-items">
+                {group.items.map((item, j) =>
+                  "heading" in item ? (
+                    <h3 key={j}>{item.heading}</h3>
+                  ) : (
+                    <div className="service-row" key={j}>
+                      <span>{item.name}</span>
+                      <span>{item.price}</span>
+                    </div>
+                  ),
+                )}
               </div>
-            );
-          })}
+            </section>
+          ))}
         </div>
       </div>
     </section>

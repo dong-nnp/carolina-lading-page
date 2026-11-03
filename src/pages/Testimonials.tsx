@@ -6,7 +6,7 @@ export default function Testimonials() {
       <div className="container">
         <div className="section-heading">
           <div>
-            <span className="eyebrow">04 / Testimonials</span>
+            <span className="eyebrow">Testimonials</span>
             <h1>
               What Our
               <br />

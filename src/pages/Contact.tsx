@@ -8,7 +8,7 @@ export default function Contact() {
       <div className="container">
         <div className="contact-layout">
           <div>
-            <span className="eyebrow">05 / Contact Us</span>
+            <span className="eyebrow">Contact Us</span>
             <h1>
               Visit <em>Us.</em>
             </h1>

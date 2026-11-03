@@ -14,7 +14,7 @@ export default function About() {
           />
         </div>
         <div className="about-copy">
-          <span className="eyebrow">01 / About Us</span>
+          <span className="eyebrow">About Us</span>
           <h1>
             The Best Service.
             <br />

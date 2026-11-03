@@ -20,7 +20,7 @@ export default function Gallery() {
       <div className="container">
         <div className="section-heading">
           <div>
-            <span className="eyebrow">03 / Photo Gallery</span>
+            <span className="eyebrow">Photo Gallery</span>
             <h1>
               Our <em>Styles.</em>
             </h1>

@@ -1,0 +1,42 @@
+[
+  {
+    "allPrices": true,
+    "groupButtons": 0,
+    "hiddenGroups": 0,
+    "overflow": false,
+    "socialBeforeFooter": true,
+    "socialsOutsideFooter": true,
+    "visibleRows": 67,
+    "width": 375
+  },
+  {
+    "allPrices": true,
+    "groupButtons": 0,
+    "hiddenGroups": 0,
+    "overflow": false,
+    "socialBeforeFooter": true,
+    "socialsOutsideFooter": true,
+    "visibleRows": 67,
+    "width": 390
+  },
+  {
+    "allPrices": true,
+    "groupButtons": 0,
+    "hiddenGroups": 0,
+    "overflow": false,
+    "socialBeforeFooter": true,
+    "socialsOutsideFooter": true,
+    "visibleRows": 67,
+    "width": 768
+  },
+  {
+    "allPrices": true,
+    "groupButtons": 0,
+    "hiddenGroups": 0,
+    "overflow": false,
+    "socialBeforeFooter": true,
+    "socialsOutsideFooter": true,
+    "visibleRows": 67,
+    "width": 1440
+  }
+]

@@ -1,5 +1,6 @@
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import SocialLinks from "./components/SocialLinks";
 import { CallButton } from "./components/Actions";
 import { BOOKING } from "./data/links";
 import Home from "./pages/Home";
@@ -44,6 +45,7 @@ export default function App() {
             </div>
           </section>
         )}
+        <SocialLinks />
       </main>
       <Footer />
       <div className="mobile-actions" aria-label="Quick actions">
