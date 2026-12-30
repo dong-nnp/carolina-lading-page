@@ -903,16 +903,30 @@ section[id] {
   gap: 12px;
 }
 .mobile-actions .button {
-  width: 58px;
-  height: 58px;
-  min-height: 58px;
+  width: 76px;
+  height: 76px;
+  min-height: 76px;
   border-radius: 50%;
-  padding: 6px;
+  padding: 8px;
   flex-direction: column;
-  font-size: 10px;
-  gap: 4px;
-  background: #171719;
-  box-shadow: 0 4px 18px #0006;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  gap: 5px;
+  color: var(--cream);
+  background: #c52740;
+  border: 1px solid #ee7187;
+  box-shadow: 0 5px 20px #b51f3666, 0 4px 14px #0006;
+}
+.mobile-actions .button:hover,
+.mobile-actions .button:focus-visible {
+  background: #a91931;
+  color: var(--cream);
+  border-color: #ff9aab;
+}
+.mobile-actions .button:focus-visible {
+  outline: 3px solid var(--cream);
+  outline-offset: 3px;
 }
 .lightbox-open .mobile-actions {
   visibility: hidden;

@@ -48,7 +48,7 @@ export default function App() {
       </main>
       <Footer />
       <div className="mobile-actions" aria-label="Quick actions">
-        <CallButton label="Call" />
+        <CallButton label="Call us" />
       </div>
     </>
   );
