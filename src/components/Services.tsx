@@ -1,6 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
 import content from "../data/content.json";
-import { BOOKING } from "../data/links";
 export default function Services() {
   return (
     <section id="services" className="section services">
@@ -12,14 +10,6 @@ export default function Services() {
             <em>beautiful canvas.</em>
           </h1>
           <p>{content.serviceIntro}</p>
-          <a
-            className="text-link"
-            href={BOOKING}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Book Now <ArrowUpRight size={17} aria-hidden="true" />
-          </a>
           <span className="services-index" aria-hidden="true">
             Manicure · Pedicure · Waxing
           </span>

@@ -1,4 +1,3 @@
-export const BOOKING = "https://www.lldtek.org/salon/appt/VTBOZk1EVXhNalE9";
 export const PHONE = "tel:+18438517766";
 export const ADDRESS = "1580 OLD TROLLEY RD, STE F, SUMMERVILLE, SC 29485";
 export const MAPS = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("CAROLINA NAILS " + ADDRESS)}`;

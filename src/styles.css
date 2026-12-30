@@ -914,28 +914,6 @@ section[id] {
   background: #171719;
   box-shadow: 0 4px 18px #0006;
 }
-.mobile-booking {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  gap: 4px;
-  width: 82px;
-  height: 82px;
-  border: 1px solid #e45e74;
-  border-radius: 50%;
-  background: var(--red);
-  color: var(--cream);
-  box-shadow: 0 6px 24px #0008;
-  text-align: center;
-  font-size: 11px;
-  font-weight: 600;
-  line-height: 1.25;
-  letter-spacing: 0.2px;
-}
-.mobile-booking:hover {
-  background: #cf2b46;
-}
 .lightbox-open .mobile-actions {
   visibility: hidden;
 }
@@ -1417,7 +1395,7 @@ section[id] {
   }
   .contact-buttons {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 10px;
   }
   .contact-buttons .button {

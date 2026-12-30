@@ -2,7 +2,6 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import SocialLinks from "./components/SocialLinks";
 import { CallButton } from "./components/Actions";
-import { BOOKING } from "./data/links";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Services from "./components/Services";
@@ -50,19 +49,6 @@ export default function App() {
       <Footer />
       <div className="mobile-actions" aria-label="Quick actions">
         <CallButton label="Call" />
-        <a
-          className="mobile-booking"
-          href={BOOKING}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Booking Now"
-        >
-          <span>
-            Booking
-            <br />
-            Now
-          </span>
-        </a>
       </div>
     </>
   );

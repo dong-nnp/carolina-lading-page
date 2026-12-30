@@ -1,5 +1,4 @@
 import { MapPin, Phone, Clock, ArrowUpRight } from "lucide-react";
-import { BookButton } from "../components/Actions";
 import content from "../data/content.json";
 import { ADDRESS, PHONE, MAPS } from "../data/links";
 export default function Contact() {
@@ -39,7 +38,6 @@ export default function Contact() {
               </div>
             </dl>
             <div className="contact-buttons">
-              <BookButton />
               <a
                 className="button button-outline"
                 href={MAPS}

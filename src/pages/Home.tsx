@@ -1,5 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
-import { BookButton, CallButton } from "../components/Actions";
+import { CallButton } from "../components/Actions";
 import content from "../data/content.json";
 export default function Home() {
   return (
@@ -34,7 +34,6 @@ export default function Home() {
               <em>The Best Styles.</em>
             </p>
             <div className="hero-actions">
-              <BookButton />
               <CallButton />
             </div>
           </div>
